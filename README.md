@@ -29,5 +29,5 @@ encouraging reflection, instructional design, and responsible AI use.
 ## Related Projects
 
 - Prompting Humanistic Thinking
-- Humanistic Prompt Engineering
+- Prompting Success
 - Janiyah GPT
