@@ -30,4 +30,4 @@ encouraging reflection, instructional design, and responsible AI use.
 
 - Prompting Humanistic Thinking
 - Prompting Success
-- Janiyah GPT
+- [Janiyah GPT](https://github.com/JordanNuance/Janiyah-GPT)
