@@ -1,5 +1,4 @@
 # Ami-GPT
-# Ami GPT
 
 An AI Prompt Engineering Collaborator designed to help faculty, staff,
 administrators, and students use generative AI intentionally,
