@@ -28,6 +28,6 @@ encouraging reflection, instructional design, and responsible AI use.
 
 ## Related Projects
 
-- Prompting Humanistic Thinking
-- Prompting Success
+- [Prompting Humanistic Thinking](https://github.com/JordanNuance/prompting-humanistic-thinking)
+- [Prompting Success](https://github.com/JordanNuance/prompting-success-generative-ai-teaching-research)
 - [Janiyah GPT](https://github.com/JordanNuance/Janiyah-GPT)
