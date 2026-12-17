@@ -6,9 +6,10 @@ ethically, and creatively.
 
 ## Purpose
 
-[Ami GPT](https://chatgpt.com/g/g-68fabd22e00881919e69fd7f859e2330-ami) serves as a thinking partner rather than an answer generator.
-It guides users through prompt engineering one step at a time while
+Ami GPT served as a thinking partner rather than an answer generator.
+It guided users through prompt engineering one step at a time while
 encouraging reflection, instructional design, and responsible AI use.
+Note: Open AI retired personal GPTs. As a result, I migrated AMI GPT to a Plug-In and it is no longer available to the public.
 
 ## Key Features
 
