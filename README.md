@@ -3,6 +3,7 @@
 An AI Prompt Engineering Collaborator designed to help faculty, staff,
 administrators, and students use generative AI intentionally,
 ethically, and creatively.
+Update: [The Evolution of Ami & Janiyah GPT](https://www.jordan-nuance.com/blog/the-evolution-of-ami-and-janiyah-ai-gpts)
 
 ## Purpose
 
